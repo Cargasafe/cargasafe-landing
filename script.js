@@ -4,7 +4,7 @@ let currentLanguage = 'en';
 function translatePage(lang) {
   currentLanguage = lang;
 
-    const APP_URL = 'https://carga-safe.web.app/dashboard';
+    const APP_URL = 'https://cargasafe.web.app/dashboard';
 
     document.querySelectorAll('.pricing-btn').forEach(el => {
         el.addEventListener('click', () => { window.location.href = APP_URL; });
@@ -29,7 +29,7 @@ function translatePage(lang) {
     const platformBtn = document.querySelector('.platform-btn');
     if (platformBtn) {
         platformBtn.addEventListener('click', () => {
-            window.location.href = 'https://carga-safe.web.app/dashboard';
+            window.location.href = 'https://cargasafe.web.app/dashboard';
         });
     }
 
